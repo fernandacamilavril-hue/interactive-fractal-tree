@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Interactive Fractal Tree</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="controls">
+    <h2>🌳 Fractal Tree</h2>
+    <label>Angle: <span id="angleVal">25</span>°</label>
+    <input type="range" id="angle" min="5" max="60" value="25" />
+
+    <label>Depth: <span id="depthVal">9</span></label>
+    <input type="range" id="depth" min="3" max="11" value="9" />
+
+    <label>Wind: <span id="windVal">2</span></label>
+    <input type="range" id="wind" min="0" max="10" value="2" />
+  </div>
+
+  <canvas id="canvas"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
